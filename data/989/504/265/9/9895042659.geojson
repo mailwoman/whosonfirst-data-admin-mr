@@ -9,6 +9,19 @@
     "geom:bbox":"-11.4543,17.73852,-11.4543,17.73852",
     "geom:latitude":17.73852,
     "geom:longitude":-11.4543,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"9212638",
+    "gn:asciiname":"Ejleiwa",
+    "gn:country_code":"MR",
+    "gn:dem":336,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13253089,
+    "gn:latitude":17.73852,
+    "gn:longitude":-11.4543,
+    "gn:modification_date":"2025-04-17",
+    "gn:name":"Ejleiwa",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695577 (Boumdeid), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13253089: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13253089"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042659,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Ejleiwa",
     "wof:parent_id":1091695577,
     "wof:placetype":"locality",

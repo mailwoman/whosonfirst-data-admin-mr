@@ -9,6 +9,19 @@
     "geom:bbox":"-14.99943,16.66015,-14.99943,16.66015",
     "geom:latitude":16.66015,
     "geom:longitude":-14.99943,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"2246656",
+    "gn:asciiname":"Moissi",
+    "gn:country_code":"MR",
+    "gn:dem":12,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13523282,
+    "gn:latitude":16.66015,
+    "gn:longitude":-14.99943,
+    "gn:modification_date":"2025-10-16",
+    "gn:name":"Moissi",
+    "gn:timezone":"Africa/Dakar",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85674881 (Trarza), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13523282: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13523282"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895090445,
-    "wof:lastmodified":1795746157,
+    "wof:lastmodified":1795932915,
     "wof:name":"Moissi",
     "wof:parent_id":85674881,
     "wof:placetype":"locality",

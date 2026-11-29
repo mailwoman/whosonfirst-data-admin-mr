@@ -9,6 +9,19 @@
     "geom:bbox":"-9.98224,16.56424,-9.98224,16.56424",
     "geom:latitude":16.56424,
     "geom:longitude":-9.98224,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"9226673",
+    "gn:asciiname":"Khweiwira",
+    "gn:country_code":"MR",
+    "gn:dem":272,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13524933,
+    "gn:latitude":16.56424,
+    "gn:longitude":-9.98224,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"Khweiwira",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695497 (Tamchekett), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13524933: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13524933"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895048416,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Khweiwira",
     "wof:parent_id":1091695497,
     "wof:placetype":"locality",

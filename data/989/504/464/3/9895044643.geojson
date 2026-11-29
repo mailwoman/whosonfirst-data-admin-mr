@@ -9,6 +9,19 @@
     "geom:bbox":"-12.14102,15.22265,-12.14102,15.22265",
     "geom:latitude":15.22265,
     "geom:longitude":-12.14102,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"9212601",
+    "gn:asciiname":"EhelSambaAbdarahmaneAlassane",
+    "gn:country_code":"MR",
+    "gn:dem":91,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13350661,
+    "gn:latitude":15.22265,
+    "gn:longitude":-12.14102,
+    "gn:modification_date":"2025-05-18",
+    "gn:name":"Ehel Samba Abdarahmane Alassane",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091694791 (Selibaby), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13350661: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13350661"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895044643,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Ehel Samba Abdarahmane Alassane",
     "wof:parent_id":1091694791,
     "wof:placetype":"locality",

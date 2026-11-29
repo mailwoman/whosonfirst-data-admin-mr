@@ -9,6 +9,19 @@
     "geom:bbox":"-15.29413,16.68164,-15.29413,16.68164",
     "geom:latitude":16.68164,
     "geom:longitude":-15.29413,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"9212604",
+    "gn:asciiname":"Akeir",
+    "gn:country_code":"MR",
+    "gn:dem":14,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13523483,
+    "gn:latitude":16.68164,
+    "gn:longitude":-15.29413,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"Akeir",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695385 (R'kiz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13523483: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13523483"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895047514,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Akeir",
     "wof:parent_id":1091695385,
     "wof:placetype":"locality",

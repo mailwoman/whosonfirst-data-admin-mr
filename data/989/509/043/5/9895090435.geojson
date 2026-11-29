@@ -9,6 +9,19 @@
     "geom:bbox":"-16.22981,19.0225,-16.22981,19.0225",
     "geom:latitude":19.0225,
     "geom:longitude":-16.22981,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"9212639",
+    "gn:asciiname":"KapmahLemhaijratt",
+    "gn:country_code":"MR",
+    "gn:dem":-9999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13520214,
+    "gn:latitude":19.0225,
+    "gn:longitude":-16.22981,
+    "gn:modification_date":"2025-10-16",
+    "gn:name":"Kapmah Lemhaijratt",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85674865 (Dakhlet Nouadhibou), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13520214: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13520214"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895090435,
-    "wof:lastmodified":1795746157,
+    "wof:lastmodified":1795932915,
     "wof:name":"Kapmah Lemhaijratt",
     "wof:parent_id":85674865,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-10.84548,16.52067,-10.84548,16.52067",
     "geom:latitude":16.52067,
     "geom:longitude":-10.84548,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"9212605",
+    "gn:asciiname":"ChivaTrois",
+    "gn:country_code":"MR",
+    "gn:dem":169,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13258724,
+    "gn:latitude":16.52067,
+    "gn:longitude":-10.84548,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Chiva Trois",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695415 (Kiffa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13258724: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13258724"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895043203,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Chiva Trois",
     "wof:parent_id":1091695415,
     "wof:placetype":"locality",

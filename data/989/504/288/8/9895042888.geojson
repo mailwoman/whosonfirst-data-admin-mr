@@ -9,6 +9,19 @@
     "geom:bbox":"-11.01511,17.04663,-11.01511,17.04663",
     "geom:latitude":17.04663,
     "geom:longitude":-11.01511,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"9212605",
+    "gn:asciiname":"OumElkhizTrois",
+    "gn:country_code":"MR",
+    "gn:dem":118,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13258356,
+    "gn:latitude":17.04663,
+    "gn:longitude":-11.01511,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Oum Elkhiz Trois",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695415 (Kiffa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13258356: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13258356"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042888,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Oum Elkhiz Trois",
     "wof:parent_id":1091695415,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-5.95525,16.31021,-5.95525,16.31021",
     "geom:latitude":16.31021,
     "geom:longitude":-5.95525,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"11996537",
+    "gn:asciiname":"Zriba",
+    "gn:country_code":"MR",
+    "gn:dem":310,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13355787,
+    "gn:latitude":16.31021,
+    "gn:longitude":-5.95525,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Zriba",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695193 (Bassikounou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13355787: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13355787"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895045628,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Zriba",
     "wof:parent_id":1091695193,
     "wof:placetype":"locality",

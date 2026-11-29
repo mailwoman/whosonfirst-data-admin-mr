@@ -9,6 +9,19 @@
     "geom:bbox":"-11.98897,15.61391,-11.98897,15.61391",
     "geom:latitude":15.61391,
     "geom:longitude":-11.98897,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"9212620",
+    "gn:asciiname":"Zaghra",
+    "gn:country_code":"MR",
+    "gn:dem":72,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13350392,
+    "gn:latitude":15.61391,
+    "gn:longitude":-11.98897,
+    "gn:modification_date":"2025-05-18",
+    "gn:name":"Zaghra",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091694841 (Ould Yenge), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13350392: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13350392"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895044384,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Zaghra",
     "wof:parent_id":1091694841,
     "wof:placetype":"locality",

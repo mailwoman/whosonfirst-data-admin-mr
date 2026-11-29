@@ -9,6 +9,19 @@
     "geom:bbox":"-8.04568,15.64867,-8.04568,15.64867",
     "geom:latitude":15.64867,
     "geom:longitude":-8.04568,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"9212609",
+    "gn:asciiname":"HseyLardhaUn",
+    "gn:country_code":"MR",
+    "gn:dem":267,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13355984,
+    "gn:latitude":15.64867,
+    "gn:longitude":-8.04568,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Hsey Lardha Un",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695261 (Timbedra), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13355984: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13355984"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895045814,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Hsey Lardha Un",
     "wof:parent_id":1091695261,
     "wof:placetype":"locality",

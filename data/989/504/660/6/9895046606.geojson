@@ -9,6 +9,19 @@
     "geom:bbox":"-15.39704,19.39985,-15.39704,19.39985",
     "geom:latitude":19.39985,
     "geom:longitude":-15.39704,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"9212639",
+    "gn:asciiname":"Elgareh",
+    "gn:country_code":"MR",
+    "gn:dem":51,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13520280,
+    "gn:latitude":19.39985,
+    "gn:longitude":-15.39704,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"Elgareh",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695891 (Akjoujt), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13520280: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13520280"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895046606,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Elgareh",
     "wof:parent_id":1091695891,
     "wof:placetype":"locality",

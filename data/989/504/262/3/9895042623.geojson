@@ -9,6 +9,19 @@
     "geom:bbox":"-11.54496,17.58375,-11.54496,17.58375",
     "geom:latitude":17.58375,
     "geom:longitude":-11.54496,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"7910310",
+    "gn:asciiname":"MeilessEhelAbderrahmane",
+    "gn:country_code":"MR",
+    "gn:dem":446,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13253044,
+    "gn:latitude":17.58375,
+    "gn:longitude":-11.54496,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Meiless Ehel Abderrahmane",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695733 (Tidjikja), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13253044: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13253044"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042623,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Meiless Ehel Abderrahmane",
     "wof:parent_id":1091695733,
     "wof:placetype":"locality",

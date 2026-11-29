@@ -9,6 +9,19 @@
     "geom:bbox":"-12.39981,17.22079,-12.39981,17.22079",
     "geom:latitude":17.22079,
     "geom:longitude":-12.39981,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"9212635",
+    "gn:asciiname":"SiyassaDeux",
+    "gn:country_code":"MR",
+    "gn:dem":75,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13253029,
+    "gn:latitude":17.22079,
+    "gn:longitude":-12.39981,
+    "gn:modification_date":"2025-04-17",
+    "gn:name":"Siyassa Deux",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695619 (Maghta Lahjar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13253029: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13253029"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042611,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Siyassa Deux",
     "wof:parent_id":1091695619,
     "wof:placetype":"locality",

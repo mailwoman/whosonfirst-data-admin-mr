@@ -9,6 +9,19 @@
     "geom:bbox":"-11.65643,20.95153,-11.65643,20.95153",
     "geom:latitude":20.95153,
     "geom:longitude":-11.65643,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"9212644",
+    "gn:asciiname":"Nderkeicha",
+    "gn:country_code":"MR",
+    "gn:dem":450,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13520415,
+    "gn:latitude":20.95153,
+    "gn:longitude":-11.65643,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"Nderkeicha",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091696073 (Ouadane), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13520415: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13520415"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895046679,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Nderkeicha",
     "wof:parent_id":1091696073,
     "wof:placetype":"locality",

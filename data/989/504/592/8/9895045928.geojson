@@ -9,6 +9,19 @@
     "geom:bbox":"-8.93563,15.55919,-8.93563,15.55919",
     "geom:latitude":15.55919,
     "geom:longitude":-8.93563,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"9226996",
+    "gn:asciiname":"EhelAya",
+    "gn:country_code":"MR",
+    "gn:dem":234,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13356102,
+    "gn:latitude":15.55919,
+    "gn:longitude":-8.93563,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Ehel Aya",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695039 (Djigueni), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13356102: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13356102"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895045928,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Ehel Aya",
     "wof:parent_id":1091695039,
     "wof:placetype":"locality",

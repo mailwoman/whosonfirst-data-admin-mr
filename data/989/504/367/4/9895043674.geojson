@@ -9,6 +9,19 @@
     "geom:bbox":"-11.25266,17.40018,-11.25266,17.40018",
     "geom:latitude":17.40018,
     "geom:longitude":-11.25266,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"9212638",
+    "gn:asciiname":"EhelSidiLemine",
+    "gn:country_code":"MR",
+    "gn:dem":171,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13259253,
+    "gn:latitude":17.40018,
+    "gn:longitude":-11.25266,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Ehel Sidi Lemine",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695577 (Boumdeid), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13259253: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13259253"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895043674,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Ehel Sidi Lemine",
     "wof:parent_id":1091695577,
     "wof:placetype":"locality",

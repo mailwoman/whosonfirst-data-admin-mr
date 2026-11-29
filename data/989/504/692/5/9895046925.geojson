@@ -9,6 +9,19 @@
     "geom:bbox":"-13.03283,20.55044,-13.03283,20.55044",
     "geom:latitude":20.55044,
     "geom:longitude":-13.03283,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"9212641",
+    "gn:asciiname":"EchewlEhelNejib",
+    "gn:country_code":"MR",
+    "gn:dem":220,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13520662,
+    "gn:latitude":20.55044,
+    "gn:longitude":-13.03283,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"Echewl Ehel Nejib",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695981 (Atar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13520662: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13520662"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895046925,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Echewl Ehel Nejib",
     "wof:parent_id":1091695981,
     "wof:placetype":"locality",

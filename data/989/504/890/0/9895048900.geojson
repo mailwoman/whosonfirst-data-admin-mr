@@ -9,6 +9,19 @@
     "geom:bbox":"-10.49915,17.46562,-10.49915,17.46562",
     "geom:latitude":17.46562,
     "geom:longitude":-10.49915,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"9226673",
+    "gn:asciiname":"Nteirza",
+    "gn:country_code":"MR",
+    "gn:dem":220,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13525423,
+    "gn:latitude":17.46562,
+    "gn:longitude":-10.49915,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"Nteirza",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695497 (Tamchekett), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13525423: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13525423"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895048900,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Nteirza",
     "wof:parent_id":1091695497,
     "wof:placetype":"locality",

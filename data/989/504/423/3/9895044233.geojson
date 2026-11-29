@@ -9,6 +9,19 @@
     "geom:bbox":"-13.36789,16.16541,-13.36789,16.16541",
     "geom:latitude":16.16541,
     "geom:longitude":-13.36789,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"9212629",
+    "gn:asciiname":"OuldJedar",
+    "gn:country_code":"MR",
+    "gn:dem":17,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13316820,
+    "gn:latitude":16.16541,
+    "gn:longitude":-13.36789,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Ould Jedar",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091694955 (Kaedi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13316820: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13316820"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895044233,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Ould Jedar",
     "wof:parent_id":1091694955,
     "wof:placetype":"locality",

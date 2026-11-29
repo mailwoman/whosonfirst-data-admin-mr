@@ -9,6 +9,19 @@
     "geom:bbox":"-10.23299,16.36128,-10.23299,16.36128",
     "geom:latitude":16.36128,
     "geom:longitude":-10.23299,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"9212625",
+    "gn:asciiname":"EgueniEhelTalebAbdallahi",
+    "gn:country_code":"MR",
+    "gn:dem":295,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13524462,
+    "gn:latitude":16.36128,
+    "gn:longitude":-10.23299,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"Egueni Ehel Taleb Abdallahi",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695069 (Tintane), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13524462: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13524462"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895047953,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Egueni Ehel Taleb Abdallahi",
     "wof:parent_id":1091695069,
     "wof:placetype":"locality",

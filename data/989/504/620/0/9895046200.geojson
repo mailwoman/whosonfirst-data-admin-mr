@@ -9,6 +9,19 @@
     "geom:bbox":"-7.40728,17.06394,-7.40728,17.06394",
     "geom:latitude":17.06394,
     "geom:longitude":-7.40728,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"9212655",
+    "gn:asciiname":"ArchaneUn",
+    "gn:country_code":"MR",
+    "gn:dem":241,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13356391,
+    "gn:latitude":17.06394,
+    "gn:longitude":-7.40728,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Archane Un",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091696039 (Oualata), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13356391: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13356391"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895046200,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Archane Un",
     "wof:parent_id":1091696039,
     "wof:placetype":"locality",

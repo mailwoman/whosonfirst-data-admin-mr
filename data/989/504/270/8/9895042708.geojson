@@ -9,6 +9,19 @@
     "geom:bbox":"-12.17704,17.44995,-12.17704,17.44995",
     "geom:latitude":17.44995,
     "geom:longitude":-12.17704,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"9212633",
+    "gn:asciiname":"Mebtouh",
+    "gn:country_code":"MR",
+    "gn:dem":304,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13253147,
+    "gn:latitude":17.44995,
+    "gn:longitude":-12.17704,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Mebtouh",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695647 (Moudjeria), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13253147: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13253147"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042708,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Mebtouh",
     "wof:parent_id":1091695647,
     "wof:placetype":"locality",

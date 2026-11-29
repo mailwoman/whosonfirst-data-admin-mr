@@ -9,6 +9,19 @@
     "geom:bbox":"-12.89204,21.57897,-12.89204,21.57897",
     "geom:latitude":21.57897,
     "geom:longitude":-12.89204,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"9212610",
+    "gn:asciiname":"RagOuldChedadOuldMhaimed",
+    "gn:country_code":"MR",
+    "gn:dem":267,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13520572,
+    "gn:latitude":21.57897,
+    "gn:longitude":-12.89204,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"Rag Ould Chedad Ould Mhaimed",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091696097 (F'Derik), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13520572: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13520572"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895046835,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Rag Ould Chedad Ould Mhaimed",
     "wof:parent_id":1091696097,
     "wof:placetype":"locality",

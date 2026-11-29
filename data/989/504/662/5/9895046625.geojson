@@ -9,6 +9,19 @@
     "geom:bbox":"-14.3772,19.83187,-14.3772,19.83187",
     "geom:latitude":19.83187,
     "geom:longitude":-14.3772,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"9212639",
+    "gn:asciiname":"SmeaaUn",
+    "gn:country_code":"MR",
+    "gn:dem":150,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13520299,
+    "gn:latitude":19.83187,
+    "gn:longitude":-14.3772,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"Sm\u00e9aa Un",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695891 (Akjoujt), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13520299: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13520299"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895046625,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Sm\u00e9aa Un",
     "wof:parent_id":1091695891,
     "wof:placetype":"locality",

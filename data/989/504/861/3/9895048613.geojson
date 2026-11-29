@@ -9,6 +9,19 @@
     "geom:bbox":"-10.09279,15.55675,-10.09279,15.55675",
     "geom:latitude":15.55675,
     "geom:longitude":-10.09279,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"9212625",
+    "gn:asciiname":"EhelOumAya",
+    "gn:country_code":"MR",
+    "gn:dem":192,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13525132,
+    "gn:latitude":15.55675,
+    "gn:longitude":-10.09279,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"Ehel Oum Aya",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695069 (Tintane), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13525132: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13525132"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895048613,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Ehel Oum Aya",
     "wof:parent_id":1091695069,
     "wof:placetype":"locality",

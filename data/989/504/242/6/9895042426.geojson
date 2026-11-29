@@ -9,6 +9,18 @@
     "geom:bbox":"-13.10247,20.36844,-13.10247,20.36844",
     "geom:latitude":20.36844,
     "geom:longitude":-13.10247,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Souigya",
+    "gn:country_code":"MR",
+    "gn:dem":274,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11951359,
+    "gn:latitude":20.36844,
+    "gn:longitude":-13.10247,
+    "gn:modification_date":"2018-09-13",
+    "gn:name":"Souigya",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695981 (Atar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11951359: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11951359"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895042426,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Souigya",
     "wof:parent_id":1091695981,
     "wof:placetype":"locality",

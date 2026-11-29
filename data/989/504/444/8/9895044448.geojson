@@ -9,6 +9,19 @@
     "geom:bbox":"-11.83006,15.13928,-11.83006,15.13928",
     "geom:latitude":15.13928,
     "geom:longitude":-11.83006,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"9212601",
+    "gn:asciiname":"Thieneli",
+    "gn:country_code":"MR",
+    "gn:dem":75,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13350458,
+    "gn:latitude":15.13928,
+    "gn:longitude":-11.83006,
+    "gn:modification_date":"2025-05-18",
+    "gn:name":"Thi\u00e9neli",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091694791 (Selibaby), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13350458: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13350458"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895044448,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Thi\u00e9neli",
     "wof:parent_id":1091694791,
     "wof:placetype":"locality",

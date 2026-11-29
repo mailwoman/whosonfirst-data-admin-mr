@@ -9,6 +9,18 @@
     "geom:bbox":"-9.19152,16.39379,-9.19152,16.39379",
     "geom:latitude":16.39379,
     "geom:longitude":-9.19152,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Blemhadher",
+    "gn:country_code":"MR",
+    "gn:dem":184,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2379873,
+    "gn:latitude":16.39379,
+    "gn:longitude":-9.19152,
+    "gn:modification_date":"2025-09-09",
+    "gn:name":"Blemhadher",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695431 (Aioun), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2379873: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2379873"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895042421,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Blemhadher",
     "wof:parent_id":1091695431,
     "wof:placetype":"locality",

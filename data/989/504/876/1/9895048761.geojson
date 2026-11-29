@@ -9,6 +9,19 @@
     "geom:bbox":"-10.11868,16.13489,-10.11868,16.13489",
     "geom:latitude":16.13489,
     "geom:longitude":-10.11868,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"9212625",
+    "gn:asciiname":"Chweitatt",
+    "gn:country_code":"MR",
+    "gn:dem":220,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13525281,
+    "gn:latitude":16.13489,
+    "gn:longitude":-10.11868,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"Chweitatt",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695069 (Tintane), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13525281: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13525281"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895048761,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Chweitatt",
     "wof:parent_id":1091695069,
     "wof:placetype":"locality",

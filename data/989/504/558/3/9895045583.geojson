@@ -9,6 +9,19 @@
     "geom:bbox":"-7.93275,15.59925,-7.93275,15.59925",
     "geom:latitude":15.59925,
     "geom:longitude":-7.93275,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"9212609",
+    "gn:asciiname":"DebayMoussa",
+    "gn:country_code":"MR",
+    "gn:dem":264,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13355738,
+    "gn:latitude":15.59925,
+    "gn:longitude":-7.93275,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Debay Moussa",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695261 (Timbedra), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13355738: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13355738"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895045583,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Debay Moussa",
     "wof:parent_id":1091695261,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-11.88682,15.98921,-11.88682,15.98921",
     "geom:latitude":15.98921,
     "geom:longitude":-11.88682,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"9212605",
+    "gn:asciiname":"MoilaElmedene",
+    "gn:country_code":"MR",
+    "gn:dem":309,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13258387,
+    "gn:latitude":15.98921,
+    "gn:longitude":-11.88682,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Moila Elmedene",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695415 (Kiffa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13258387: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13258387"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042912,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Moila Elmedene",
     "wof:parent_id":1091695415,
     "wof:placetype":"locality",

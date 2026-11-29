@@ -9,6 +9,19 @@
     "geom:bbox":"-14.99388,21.28639,-14.99388,21.28639",
     "geom:latitude":21.28639,
     "geom:longitude":-14.99388,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"9212637",
+    "gn:asciiname":"Inal",
+    "gn:country_code":"MR",
+    "gn:dem":306,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13520234,
+    "gn:latitude":21.28639,
+    "gn:longitude":-14.99388,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"Inal",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695961 (Nouadhibou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13520234: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13520234"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895046560,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Inal",
     "wof:parent_id":1091695961,
     "wof:placetype":"locality",

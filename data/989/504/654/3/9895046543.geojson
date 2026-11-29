@@ -9,6 +9,19 @@
     "geom:bbox":"-16.17305,18.8721,-16.17305,18.8721",
     "geom:latitude":18.8721,
     "geom:longitude":-16.17305,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"9212639",
+    "gn:asciiname":"Tiwilitt",
+    "gn:country_code":"MR",
+    "gn:dem":18,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13520217,
+    "gn:latitude":18.8721,
+    "gn:longitude":-16.17305,
+    "gn:modification_date":"2025-10-16",
+    "gn:name":"Tiwilitt",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695961 (Nouadhibou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13520217: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13520217"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895046543,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Tiwilitt",
     "wof:parent_id":1091695961,
     "wof:placetype":"locality",

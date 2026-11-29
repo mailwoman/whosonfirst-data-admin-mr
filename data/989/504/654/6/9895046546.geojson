@@ -9,6 +9,19 @@
     "geom:bbox":"-15.99257,20.25603,-15.99257,20.25603",
     "geom:latitude":20.25603,
     "geom:longitude":-15.99257,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"11996536",
+    "gn:asciiname":"Antenatt",
+    "gn:country_code":"MR",
+    "gn:dem":28,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13520220,
+    "gn:latitude":20.25603,
+    "gn:longitude":-15.99257,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"Antenatt",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695961 (Nouadhibou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13520220: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13520220"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895046546,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Antenatt",
     "wof:parent_id":1091695961,
     "wof:placetype":"locality",

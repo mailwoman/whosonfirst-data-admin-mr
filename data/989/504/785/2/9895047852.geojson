@@ -9,6 +9,19 @@
     "geom:bbox":"-9.73699,15.44813,-9.73699,15.44813",
     "geom:latitude":15.44813,
     "geom:longitude":-9.73699,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"9212627",
+    "gn:asciiname":"DarEssalamElbar",
+    "gn:country_code":"MR",
+    "gn:dem":183,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13524360,
+    "gn:latitude":15.44813,
+    "gn:longitude":-9.73699,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"Dar Essalam Elbar",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091694947 (Kobeni), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13524360: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13524360"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895047852,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Dar Essalam Elbar",
     "wof:parent_id":1091694947,
     "wof:placetype":"locality",

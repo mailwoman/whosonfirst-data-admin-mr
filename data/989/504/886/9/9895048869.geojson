@@ -9,6 +9,19 @@
     "geom:bbox":"-9.32385,16.5093,-9.32385,16.5093",
     "geom:latitude":16.5093,
     "geom:longitude":-9.32385,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"9212606",
+    "gn:asciiname":"EhelAmar",
+    "gn:country_code":"MR",
+    "gn:dem":179,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13525390,
+    "gn:latitude":16.5093,
+    "gn:longitude":-9.32385,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"Ehel Amar",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695431 (Aioun), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13525390: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13525390"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895048869,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Ehel Amar",
     "wof:parent_id":1091695431,
     "wof:placetype":"locality",

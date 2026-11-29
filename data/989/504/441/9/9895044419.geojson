@@ -9,6 +9,19 @@
     "geom:bbox":"-11.85836,15.51185,-11.85836,15.51185",
     "geom:latitude":15.51185,
     "geom:longitude":-11.85836,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"9212620",
+    "gn:asciiname":"TaghadaElmedene",
+    "gn:country_code":"MR",
+    "gn:dem":214,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13350427,
+    "gn:latitude":15.51185,
+    "gn:longitude":-11.85836,
+    "gn:modification_date":"2025-05-18",
+    "gn:name":"Taghada Elmedene",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091694841 (Ould Yenge), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13350427: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13350427"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895044419,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Taghada Elmedene",
     "wof:parent_id":1091694841,
     "wof:placetype":"locality",

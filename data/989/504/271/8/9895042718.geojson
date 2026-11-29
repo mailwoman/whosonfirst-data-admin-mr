@@ -9,6 +9,19 @@
     "geom:bbox":"-11.76434,17.67122,-11.76434,17.67122",
     "geom:latitude":17.67122,
     "geom:longitude":-11.76434,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"7910310",
+    "gn:asciiname":"Atratig",
+    "gn:country_code":"MR",
+    "gn:dem":324,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13253159,
+    "gn:latitude":17.67122,
+    "gn:longitude":-11.76434,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Atratig",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695733 (Tidjikja), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13253159: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13253159"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042718,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Atratig",
     "wof:parent_id":1091695733,
     "wof:placetype":"locality",

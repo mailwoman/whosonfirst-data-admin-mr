@@ -9,6 +9,19 @@
     "geom:bbox":"-10.09106,15.56586,-10.09106,15.56586",
     "geom:latitude":15.56586,
     "geom:longitude":-10.09106,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"9212625",
+    "gn:asciiname":"DembaDemba",
+    "gn:country_code":"MR",
+    "gn:dem":191,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13525200,
+    "gn:latitude":15.56586,
+    "gn:longitude":-10.09106,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"Demba Demba",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695069 (Tintane), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13525200: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13525200"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895048681,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Demba Demba",
     "wof:parent_id":1091695069,
     "wof:placetype":"locality",

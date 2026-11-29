@@ -9,6 +9,19 @@
     "geom:bbox":"-12.40015,16.25061,-12.40015,16.25061",
     "geom:latitude":16.25061,
     "geom:longitude":-12.40015,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"9229053",
+    "gn:asciiname":"AkwatilEnamouss",
+    "gn:country_code":"MR",
+    "gn:dem":49,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13258914,
+    "gn:latitude":16.25061,
+    "gn:longitude":-12.40015,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Akwatil Enamouss",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695353 (Barkeol), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13258914: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13258914"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895043372,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Akwatil Enamouss",
     "wof:parent_id":1091695353,
     "wof:placetype":"locality",

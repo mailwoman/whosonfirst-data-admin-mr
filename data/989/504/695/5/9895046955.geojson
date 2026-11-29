@@ -9,6 +9,19 @@
     "geom:bbox":"-12.33233,20.48783,-12.33233,20.48783",
     "geom:latitude":20.48783,
     "geom:longitude":-12.33233,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"9212628",
+    "gn:asciiname":"Ntekemkemt",
+    "gn:country_code":"MR",
+    "gn:dem":304,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13520692,
+    "gn:latitude":20.48783,
+    "gn:longitude":-12.33233,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"Ntekemkemt",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695857 (Chinguity), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13520692: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13520692"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895046955,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Ntekemkemt",
     "wof:parent_id":1091695857,
     "wof:placetype":"locality",

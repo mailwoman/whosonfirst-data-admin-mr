@@ -9,6 +9,19 @@
     "geom:bbox":"-16.18354,19.02453,-16.18354,19.02453",
     "geom:latitude":19.02453,
     "geom:longitude":-16.18354,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"9212639",
+    "gn:asciiname":"LemhaijrattEljedida",
+    "gn:country_code":"MR",
+    "gn:dem":29,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13520199,
+    "gn:latitude":19.02453,
+    "gn:longitude":-16.18354,
+    "gn:modification_date":"2025-10-16",
+    "gn:name":"Lemhaijratt Eljedida",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695961 (Nouadhibou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13520199: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13520199"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895046527,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Lemhaijratt Eljedida",
     "wof:parent_id":1091695961,
     "wof:placetype":"locality",

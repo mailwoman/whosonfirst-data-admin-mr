@@ -9,6 +9,19 @@
     "geom:bbox":"-16.03516,17.51831,-16.03516,17.51831",
     "geom:latitude":17.51831,
     "geom:longitude":-16.03516,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"8051339",
+    "gn:asciiname":"NouekcheIdjewadj",
+    "gn:country_code":"MR",
+    "gn:dem":15,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13523575,
+    "gn:latitude":17.51831,
+    "gn:longitude":-16.03516,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"Nouekche Idjewadj",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695675 (Ouad Naga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13523575: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13523575"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895047606,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Nouekche Idjewadj",
     "wof:parent_id":1091695675,
     "wof:placetype":"locality",
