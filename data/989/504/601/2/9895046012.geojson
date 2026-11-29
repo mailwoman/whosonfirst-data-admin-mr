@@ -9,6 +9,19 @@
     "geom:bbox":"-7.3791,15.85824,-7.3791,15.85824",
     "geom:latitude":15.85824,
     "geom:longitude":-7.3791,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"9212623",
+    "gn:asciiname":"LeboiziyaLadem",
+    "gn:country_code":"MR",
+    "gn:dem":278,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13356193,
+    "gn:latitude":15.85824,
+    "gn:longitude":-7.3791,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Leboiziya Ladem",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091694873 (Amourj), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13356193: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13356193"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895046012,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Leboiziya Ladem",
     "wof:parent_id":1091694873,
     "wof:placetype":"locality",

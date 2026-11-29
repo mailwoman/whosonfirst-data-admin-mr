@@ -9,6 +9,19 @@
     "geom:bbox":"-12.00676,16.65821,-12.00676,16.65821",
     "geom:latitude":16.65821,
     "geom:longitude":-12.00676,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"9212602",
+    "gn:asciiname":"OumEdli",
+    "gn:country_code":"MR",
+    "gn:dem":283,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13258385,
+    "gn:latitude":16.65821,
+    "gn:longitude":-12.00676,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Oum Edli",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695319 (Guerrou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13258385: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13258385"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042910,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Oum Edli",
     "wof:parent_id":1091695319,
     "wof:placetype":"locality",

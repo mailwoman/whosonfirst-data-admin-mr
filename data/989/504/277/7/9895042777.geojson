@@ -9,6 +9,19 @@
     "geom:bbox":"-11.33419,16.02426,-11.33419,16.02426",
     "geom:latitude":16.02426,
     "geom:longitude":-11.33419,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"9212624",
+    "gn:asciiname":"LebheiraUn",
+    "gn:country_code":"MR",
+    "gn:dem":101,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13258228,
+    "gn:latitude":16.02426,
+    "gn:longitude":-11.33419,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Lebheira Un",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091694911 (Kankossa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13258228: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13258228"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042777,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Lebheira Un",
     "wof:parent_id":1091694911,
     "wof:placetype":"locality",

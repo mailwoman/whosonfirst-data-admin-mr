@@ -9,6 +9,19 @@
     "geom:bbox":"-7.02174,16.05192,-7.02174,16.05192",
     "geom:latitude":16.05192,
     "geom:longitude":-7.02174,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"9212623",
+    "gn:asciiname":"Boumemsouha",
+    "gn:country_code":"MR",
+    "gn:dem":275,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13356493,
+    "gn:latitude":16.05192,
+    "gn:longitude":-7.02174,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Boumemsouha",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091694873 (Amourj), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13356493: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13356493"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895046297,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Boumemsouha",
     "wof:parent_id":1091694873,
     "wof:placetype":"locality",

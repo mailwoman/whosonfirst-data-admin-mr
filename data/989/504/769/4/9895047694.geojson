@@ -9,6 +9,19 @@
     "geom:bbox":"-15.87153,17.25447,-15.87153,17.25447",
     "geom:latitude":17.25447,
     "geom:longitude":-15.87153,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"8051340",
+    "gn:asciiname":"EhelWeissina",
+    "gn:country_code":"MR",
+    "gn:dem":26,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13523666,
+    "gn:latitude":17.25447,
+    "gn:longitude":-15.87153,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"Ehel Weissina",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695465 (Mederdra), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13523666: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13523666"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895047694,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Ehel Weissina",
     "wof:parent_id":1091695465,
     "wof:placetype":"locality",

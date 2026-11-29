@@ -9,6 +9,19 @@
     "geom:bbox":"-11.70237,16.28528,-11.70237,16.28528",
     "geom:latitude":16.28528,
     "geom:longitude":-11.70237,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"9212605",
+    "gn:asciiname":"SoumougaUn",
+    "gn:country_code":"MR",
+    "gn:dem":146,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13258642,
+    "gn:latitude":16.28528,
+    "gn:longitude":-11.70237,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Soumouga Un",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695415 (Kiffa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13258642: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13258642"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895043132,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Soumouga Un",
     "wof:parent_id":1091695415,
     "wof:placetype":"locality",

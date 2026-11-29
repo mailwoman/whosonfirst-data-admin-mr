@@ -9,6 +9,18 @@
     "geom:bbox":"-13.18212,20.27507,-13.18212,20.27507",
     "geom:latitude":20.27507,
     "geom:longitude":-13.18212,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Tazent",
+    "gn:country_code":"MR",
+    "gn:dem":225,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11951357,
+    "gn:latitude":20.27507,
+    "gn:longitude":-13.18212,
+    "gn:modification_date":"2018-09-13",
+    "gn:name":"Tazent",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695981 (Atar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11951357: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11951357"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895042425,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Tazent",
     "wof:parent_id":1091695981,
     "wof:placetype":"locality",

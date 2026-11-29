@@ -9,6 +9,19 @@
     "geom:bbox":"-12.87259,15.2599,-12.87259,15.2599",
     "geom:latitude":15.2599,
     "geom:longitude":-12.87259,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"9166367",
+    "gn:asciiname":"Loboudou",
+    "gn:country_code":"MR",
+    "gn:dem":15,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13316857,
+    "gn:latitude":15.2599,
+    "gn:longitude":-12.87259,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Loboudou",
+    "gn:timezone":"Africa/Dakar",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85674891 (Gorgol), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13316857: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13316857"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895090432,
-    "wof:lastmodified":1795746157,
+    "wof:lastmodified":1795932915,
     "wof:name":"Loboudou",
     "wof:parent_id":85674891,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-10.53407,15.68631,-10.53407,15.68631",
     "geom:latitude":15.68631,
     "geom:longitude":-10.53407,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"9212625",
+    "gn:asciiname":"Sersar",
+    "gn:country_code":"MR",
+    "gn:dem":152,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13524781,
+    "gn:latitude":15.68631,
+    "gn:longitude":-10.53407,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"Sersar",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695069 (Tintane), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13524781: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13524781"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895048268,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Sersar",
     "wof:parent_id":1091695069,
     "wof:placetype":"locality",

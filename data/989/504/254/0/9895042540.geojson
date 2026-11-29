@@ -9,6 +9,19 @@
     "geom:bbox":"-10.55284,18.63367,-10.55284,18.63367",
     "geom:latitude":18.63367,
     "geom:longitude":-10.55284,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"9212630",
+    "gn:asciiname":"Twajil",
+    "gn:country_code":"MR",
+    "gn:dem":474,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13252941,
+    "gn:latitude":18.63367,
+    "gn:longitude":-10.55284,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Twajil",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695767 (Tichitt), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13252941: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13252941"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042540,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Twajil",
     "wof:parent_id":1091695767,
     "wof:placetype":"locality",

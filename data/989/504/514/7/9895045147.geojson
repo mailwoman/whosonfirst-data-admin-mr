@@ -9,6 +9,19 @@
     "geom:bbox":"-7.64853,16.20503,-7.64853,16.20503",
     "geom:latitude":16.20503,
     "geom:longitude":-7.64853,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"9212608",
+    "gn:asciiname":"EhelAhmedDegla",
+    "gn:country_code":"MR",
+    "gn:dem":212,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13355267,
+    "gn:latitude":16.20503,
+    "gn:longitude":-7.64853,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Ehel Ahmed Degla",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695295 (Nema), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13355267: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13355267"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895045147,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Ehel Ahmed Degla",
     "wof:parent_id":1091695295,
     "wof:placetype":"locality",

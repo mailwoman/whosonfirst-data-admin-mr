@@ -9,6 +9,19 @@
     "geom:bbox":"-10.99871,17.07063,-10.99871,17.07063",
     "geom:latitude":17.07063,
     "geom:longitude":-10.99871,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"9212605",
+    "gn:asciiname":"OumElkhizDeux",
+    "gn:country_code":"MR",
+    "gn:dem":121,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13258483,
+    "gn:latitude":17.07063,
+    "gn:longitude":-10.99871,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Oum Elkhiz Deux",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695415 (Kiffa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13258483: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13258483"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042992,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Oum Elkhiz Deux",
     "wof:parent_id":1091695415,
     "wof:placetype":"locality",

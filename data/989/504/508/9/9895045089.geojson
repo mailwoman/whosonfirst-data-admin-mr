@@ -9,6 +9,19 @@
     "geom:bbox":"-6.94999,16.20177,-6.94999,16.20177",
     "geom:latitude":16.20177,
     "geom:longitude":-6.94999,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"9212608",
+    "gn:asciiname":"Lejwad",
+    "gn:country_code":"MR",
+    "gn:dem":300,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13355203,
+    "gn:latitude":16.20177,
+    "gn:longitude":-6.94999,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Lejwad",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695295 (Nema), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13355203: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13355203"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895045089,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Lejwad",
     "wof:parent_id":1091695295,
     "wof:placetype":"locality",

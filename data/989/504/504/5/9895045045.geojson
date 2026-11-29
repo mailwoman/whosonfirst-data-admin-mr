@@ -9,6 +9,19 @@
     "geom:bbox":"-8.99271,15.59692,-8.99271,15.59692",
     "geom:latitude":15.59692,
     "geom:longitude":-8.99271,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"9212627",
+    "gn:asciiname":"GalaeWatya",
+    "gn:country_code":"MR",
+    "gn:dem":220,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13355157,
+    "gn:latitude":15.59692,
+    "gn:longitude":-8.99271,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Galae Watya",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091694947 (Kobeni), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13355157: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13355157"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895045045,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Galae Watya",
     "wof:parent_id":1091694947,
     "wof:placetype":"locality",

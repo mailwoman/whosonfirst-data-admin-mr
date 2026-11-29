@@ -9,6 +9,19 @@
     "geom:bbox":"-10.27397,15.57509,-10.27397,15.57509",
     "geom:latitude":15.57509,
     "geom:longitude":-10.27397,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"9212625",
+    "gn:asciiname":"KeleilaDeni",
+    "gn:country_code":"MR",
+    "gn:dem":165,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13525203,
+    "gn:latitude":15.57509,
+    "gn:longitude":-10.27397,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"Keleila Deni",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695069 (Tintane), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13525203: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13525203"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895048684,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Keleila Deni",
     "wof:parent_id":1091695069,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-10.94549,15.62412,-10.94549,15.62412",
     "geom:latitude":15.62412,
     "geom:longitude":-10.94549,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"9212624",
+    "gn:asciiname":"Zirgag",
+    "gn:country_code":"MR",
+    "gn:dem":222,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13258630,
+    "gn:latitude":15.62412,
+    "gn:longitude":-10.94549,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Zirgag",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091694911 (Kankossa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13258630: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13258630"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895043120,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Zirgag",
     "wof:parent_id":1091694911,
     "wof:placetype":"locality",

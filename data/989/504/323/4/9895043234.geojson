@@ -9,6 +9,19 @@
     "geom:bbox":"-11.92579,15.93705,-11.92579,15.93705",
     "geom:latitude":15.93705,
     "geom:longitude":-11.92579,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"9212605",
+    "gn:asciiname":"MessyelLeadham",
+    "gn:country_code":"MR",
+    "gn:dem":228,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13258758,
+    "gn:latitude":15.93705,
+    "gn:longitude":-11.92579,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Messyel Leadham",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695415 (Kiffa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13258758: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13258758"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895043234,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Messyel Leadham",
     "wof:parent_id":1091695415,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-15.57681,17.47801,-15.57681,17.47801",
     "geom:latitude":17.47801,
     "geom:longitude":-15.57681,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"8051340",
+    "gn:asciiname":"VihelBarka",
+    "gn:country_code":"MR",
+    "gn:dem":22,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13523653,
+    "gn:latitude":17.47801,
+    "gn:longitude":-15.57681,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"Vih el Barka",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695465 (Mederdra), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13523653: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13523653"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895047682,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Vih el Barka",
     "wof:parent_id":1091695465,
     "wof:placetype":"locality",

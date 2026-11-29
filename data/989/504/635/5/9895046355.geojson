@@ -9,6 +9,19 @@
     "geom:bbox":"-6.65337,16.99202,-6.65337,16.99202",
     "geom:latitude":16.99202,
     "geom:longitude":-6.65337,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"11996537",
+    "gn:asciiname":"HassiEhelSaghaida",
+    "gn:country_code":"MR",
+    "gn:dem":327,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13356559,
+    "gn:latitude":16.99202,
+    "gn:longitude":-6.65337,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Hassi Ehel Saghaida",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091696039 (Oualata), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13356559: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13356559"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895046355,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Hassi Ehel Saghaida",
     "wof:parent_id":1091696039,
     "wof:placetype":"locality",

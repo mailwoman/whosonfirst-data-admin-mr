@@ -9,6 +9,19 @@
     "geom:bbox":"-6.96544,15.51787,-6.96544,15.51787",
     "geom:latitude":15.51787,
     "geom:longitude":-6.96544,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"9212623",
+    "gn:asciiname":"BayEhelAhmedSeiloum",
+    "gn:country_code":"MR",
+    "gn:dem":257,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13355678,
+    "gn:latitude":15.51787,
+    "gn:longitude":-6.96544,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Bay Ehel Ahmed Seiloum",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091694873 (Amourj), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13355678: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13355678"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895045528,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Bay Ehel Ahmed Seiloum",
     "wof:parent_id":1091694873,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-6.90651,15.56263,-6.90651,15.56263",
     "geom:latitude":15.56263,
     "geom:longitude":-6.90651,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"9212623",
+    "gn:asciiname":"EbattIdabek",
+    "gn:country_code":"MR",
+    "gn:dem":254,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13355893,
+    "gn:latitude":15.56263,
+    "gn:longitude":-6.90651,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Ebatt Idabek",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091694873 (Amourj), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13355893: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13355893"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895045726,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Ebatt Idabek",
     "wof:parent_id":1091694873,
     "wof:placetype":"locality",

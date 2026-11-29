@@ -9,6 +9,19 @@
     "geom:bbox":"-11.95702,16.08937,-11.95702,16.08937",
     "geom:latitude":16.08937,
     "geom:longitude":-11.95702,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"9212605",
+    "gn:asciiname":"WoidEssersar",
+    "gn:country_code":"MR",
+    "gn:dem":213,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13259074,
+    "gn:latitude":16.08937,
+    "gn:longitude":-11.95702,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Woid Essersar",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695415 (Kiffa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13259074: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13259074"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895043513,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Woid Essersar",
     "wof:parent_id":1091695415,
     "wof:placetype":"locality",

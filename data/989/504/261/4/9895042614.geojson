@@ -9,6 +9,19 @@
     "geom:bbox":"-11.84797,18.32118,-11.84797,18.32118",
     "geom:latitude":18.32118,
     "geom:longitude":-11.84797,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"7910310",
+    "gn:asciiname":"OueinattErji",
+    "gn:country_code":"MR",
+    "gn:dem":294,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13253032,
+    "gn:latitude":18.32118,
+    "gn:longitude":-11.84797,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Oueinatt Erji",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695733 (Tidjikja), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13253032: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13253032"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042614,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Oueinatt Erji",
     "wof:parent_id":1091695733,
     "wof:placetype":"locality",

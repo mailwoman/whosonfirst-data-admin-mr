@@ -9,6 +9,19 @@
     "geom:bbox":"-8.08448,15.70221,-8.08448,15.70221",
     "geom:latitude":15.70221,
     "geom:longitude":-8.08448,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"9212609",
+    "gn:asciiname":"EhelEchourva",
+    "gn:country_code":"MR",
+    "gn:dem":249,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13355223,
+    "gn:latitude":15.70221,
+    "gn:longitude":-8.08448,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Ehel Echourva",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695261 (Timbedra), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13355223: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13355223"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895045108,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Ehel Echourva",
     "wof:parent_id":1091695261,
     "wof:placetype":"locality",

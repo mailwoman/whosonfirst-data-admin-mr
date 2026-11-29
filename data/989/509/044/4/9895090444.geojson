@@ -9,6 +9,19 @@
     "geom:bbox":"-15.1558,16.58975,-15.1558,16.58975",
     "geom:latitude":16.58975,
     "geom:longitude":-15.1558,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"2246656",
+    "gn:asciiname":"DarEsselama",
+    "gn:country_code":"MR",
+    "gn:dem":12,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13523264,
+    "gn:latitude":16.58975,
+    "gn:longitude":-15.1558,
+    "gn:modification_date":"2025-10-16",
+    "gn:name":"Dar Esselama",
+    "gn:timezone":"Africa/Dakar",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85674881 (Trarza), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13523264: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13523264"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895090444,
-    "wof:lastmodified":1795746157,
+    "wof:lastmodified":1795932915,
     "wof:name":"Dar Esselama",
     "wof:parent_id":85674881,
     "wof:placetype":"locality",

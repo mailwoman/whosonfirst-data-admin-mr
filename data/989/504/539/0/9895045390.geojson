@@ -9,6 +9,19 @@
     "geom:bbox":"-8.04208,15.8751,-8.04208,15.8751",
     "geom:latitude":15.8751,
     "geom:longitude":-8.04208,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"9212609",
+    "gn:asciiname":"MabroukEhelCheikh",
+    "gn:country_code":"MR",
+    "gn:dem":231,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13355529,
+    "gn:latitude":15.8751,
+    "gn:longitude":-8.04208,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Mabrouk Ehel Cheikh",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695261 (Timbedra), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13355529: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13355529"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895045390,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Mabrouk Ehel Cheikh",
     "wof:parent_id":1091695261,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-12.67917,16.17233,-12.67917,16.17233",
     "geom:latitude":16.17233,
     "geom:longitude":-12.67917,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"9212634",
+    "gn:asciiname":"OuldAliDeux",
+    "gn:country_code":"MR",
+    "gn:dem":45,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13316533,
+    "gn:latitude":16.17233,
+    "gn:longitude":-12.67917,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Ould Ali Deux",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695009 (M'Bout), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13316533: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13316533"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895043962,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Ould Ali Deux",
     "wof:parent_id":1091695009,
     "wof:placetype":"locality",

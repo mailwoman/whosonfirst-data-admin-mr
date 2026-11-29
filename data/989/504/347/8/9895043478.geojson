@@ -9,6 +9,19 @@
     "geom:bbox":"-12.27794,16.82281,-12.27794,16.82281",
     "geom:latitude":16.82281,
     "geom:longitude":-12.27794,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"9229053",
+    "gn:asciiname":"VoraeImijij",
+    "gn:country_code":"MR",
+    "gn:dem":76,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13259030,
+    "gn:latitude":16.82281,
+    "gn:longitude":-12.27794,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Vorae Imijij",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695353 (Barkeol), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13259030: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13259030"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895043478,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Vorae Imijij",
     "wof:parent_id":1091695353,
     "wof:placetype":"locality",

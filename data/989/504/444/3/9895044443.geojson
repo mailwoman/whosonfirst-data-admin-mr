@@ -9,6 +9,19 @@
     "geom:bbox":"-12.02842,15.21805,-12.02842,15.21805",
     "geom:latitude":15.21805,
     "geom:longitude":-12.02842,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"9212601",
+    "gn:asciiname":"EhelTeitatt",
+    "gn:country_code":"MR",
+    "gn:dem":144,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13350453,
+    "gn:latitude":15.21805,
+    "gn:longitude":-12.02842,
+    "gn:modification_date":"2025-05-18",
+    "gn:name":"Ehel Teitatt",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091694791 (Selibaby), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13350453: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13350453"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895044443,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Ehel Teitatt",
     "wof:parent_id":1091694791,
     "wof:placetype":"locality",

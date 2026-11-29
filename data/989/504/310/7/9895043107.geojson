@@ -9,6 +9,19 @@
     "geom:bbox":"-11.53298,17.18046,-11.53298,17.18046",
     "geom:latitude":17.18046,
     "geom:longitude":-11.53298,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"9212633",
+    "gn:asciiname":"HseyEtine",
+    "gn:country_code":"MR",
+    "gn:dem":237,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13258614,
+    "gn:latitude":17.18046,
+    "gn:longitude":-11.53298,
+    "gn:modification_date":"2025-04-17",
+    "gn:name":"Hsey Etine",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695647 (Moudjeria), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13258614: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13258614"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895043107,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Hsey Etine",
     "wof:parent_id":1091695647,
     "wof:placetype":"locality",

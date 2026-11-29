@@ -9,6 +9,19 @@
     "geom:bbox":"-7.24813,17.11561,-7.24813,17.11561",
     "geom:latitude":17.11561,
     "geom:longitude":-7.24813,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"9212655",
+    "gn:asciiname":"KereyElmoujtaba",
+    "gn:country_code":"MR",
+    "gn:dem":298,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13356355,
+    "gn:latitude":17.11561,
+    "gn:longitude":-7.24813,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Kerey Elmoujtaba",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091696039 (Oualata), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13356355: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13356355"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895046165,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Kerey Elmoujtaba",
     "wof:parent_id":1091696039,
     "wof:placetype":"locality",

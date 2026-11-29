@@ -9,6 +9,19 @@
     "geom:bbox":"-15.50738,17.92618,-15.50738,17.92618",
     "geom:latitude":17.92618,
     "geom:longitude":-15.50738,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"8051339",
+    "gn:asciiname":"Lekhweiter",
+    "gn:country_code":"MR",
+    "gn:dem":18,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13523557,
+    "gn:latitude":17.92618,
+    "gn:longitude":-15.50738,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"Lekhweiter",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695675 (Ouad Naga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13523557: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13523557"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895047588,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Lekhweiter",
     "wof:parent_id":1091695675,
     "wof:placetype":"locality",

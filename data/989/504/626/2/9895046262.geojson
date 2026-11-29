@@ -9,6 +9,19 @@
     "geom:bbox":"-7.43665,16.98208,-7.43665,16.98208",
     "geom:latitude":16.98208,
     "geom:longitude":-7.43665,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"9212655",
+    "gn:asciiname":"EhelTalebElyass",
+    "gn:country_code":"MR",
+    "gn:dem":195,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13356455,
+    "gn:latitude":16.98208,
+    "gn:longitude":-7.43665,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Ehel Taleb Elyass",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091696039 (Oualata), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13356455: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13356455"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895046262,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Ehel Taleb Elyass",
     "wof:parent_id":1091696039,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-8.08648,15.91768,-8.08648,15.91768",
     "geom:latitude":15.91768,
     "geom:longitude":-8.08648,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"9212609",
+    "gn:asciiname":"EhelTalebSamba",
+    "gn:country_code":"MR",
+    "gn:dem":231,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13354925,
+    "gn:latitude":15.91768,
+    "gn:longitude":-8.08648,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Ehel Taleb Samba",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695261 (Timbedra), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13354925: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13354925"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895044831,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Ehel Taleb Samba",
     "wof:parent_id":1091695261,
     "wof:placetype":"locality",

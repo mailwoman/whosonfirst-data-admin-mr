@@ -9,7 +9,20 @@
     "geom:bbox":"-5.79067,15.85615,-5.79067,15.85615",
     "geom:latitude":15.85615,
     "geom:longitude":-5.79067,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"9222754",
+    "gn:asciiname":"Mbera",
+    "gn:country_code":"MR",
+    "gn:dem":295,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12718654,
+    "gn:latitude":15.85615,
+    "gn:longitude":-5.79067,
+    "gn:modification_date":"2024-01-18",
+    "gn:name":"Mbera",
     "gn:population":58985,
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695193 (Bassikounou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12718654: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12718654"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895042437,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Mbera",
     "wof:parent_id":1091695193,
     "wof:placetype":"locality",

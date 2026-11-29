@@ -9,6 +9,19 @@
     "geom:bbox":"-11.60854,15.89973,-11.60854,15.89973",
     "geom:latitude":15.89973,
     "geom:longitude":-11.60854,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"9212624",
+    "gn:asciiname":"KerkriDeux",
+    "gn:country_code":"MR",
+    "gn:dem":102,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13350395,
+    "gn:latitude":15.89973,
+    "gn:longitude":-11.60854,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Kerkri Deux",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091694841 (Ould Yenge), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13350395: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13350395"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895044387,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Kerkri Deux",
     "wof:parent_id":1091694841,
     "wof:placetype":"locality",

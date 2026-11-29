@@ -9,6 +9,19 @@
     "geom:bbox":"-15.13261,17.81396,-15.13261,17.81396",
     "geom:latitude":17.81396,
     "geom:longitude":-15.13261,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"8051341",
+    "gn:asciiname":"ElGhachouattTrois",
+    "gn:country_code":"MR",
+    "gn:dem":34,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13523166,
+    "gn:latitude":17.81396,
+    "gn:longitude":-15.13261,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"El Ghachouatt Trois",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695697 (Boutilimit), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13523166: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13523166"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895047203,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"El Ghachouatt Trois",
     "wof:parent_id":1091695697,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-12.10158,18.55591,-12.10158,18.55591",
     "geom:latitude":18.55591,
     "geom:longitude":-12.10158,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"7910310",
+    "gn:asciiname":"Nwachid",
+    "gn:country_code":"MR",
+    "gn:dem":254,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13253063,
+    "gn:latitude":18.55591,
+    "gn:longitude":-12.10158,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Nwachid",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695733 (Tidjikja), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13253063: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13253063"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042636,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Nwachid",
     "wof:parent_id":1091695733,
     "wof:placetype":"locality",

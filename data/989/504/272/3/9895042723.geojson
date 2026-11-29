@@ -9,6 +9,19 @@
     "geom:bbox":"-11.61213,17.49108,-11.61213,17.49108",
     "geom:latitude":17.49108,
     "geom:longitude":-11.61213,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"7910310",
+    "gn:asciiname":"AkhmessTeidoumUn",
+    "gn:country_code":"MR",
+    "gn:dem":458,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13253167,
+    "gn:latitude":17.49108,
+    "gn:longitude":-11.61213,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Akhmess Teidoum Un",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695733 (Tidjikja), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13253167: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13253167"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042723,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Akhmess Teidoum Un",
     "wof:parent_id":1091695733,
     "wof:placetype":"locality",

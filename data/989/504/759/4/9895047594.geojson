@@ -9,6 +9,19 @@
     "geom:bbox":"-13.99786,17.71683,-13.99786,17.71683",
     "geom:latitude":17.71683,
     "geom:longitude":-13.99786,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"8051341",
+    "gn:asciiname":"Elmeraa",
+    "gn:country_code":"MR",
+    "gn:dem":75,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13523563,
+    "gn:latitude":17.71683,
+    "gn:longitude":-13.99786,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"Elmeraa",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"MR",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091695697 (Boutilimit), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13523563: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13523563"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895047594,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932915,
     "wof:name":"Elmeraa",
     "wof:parent_id":1091695697,
     "wof:placetype":"locality",
